@@ -1,0 +1,1 @@
+Welcome to the NS2_CombatPlusPlus wiki!
